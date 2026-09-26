@@ -1,0 +1,1974 @@
+{
+  "generator": "tools/export_models.py",
+  "units": "1 unit = 1 Roblox stud",
+  "source": "assets3d/models.json",
+  "source_sha256": "635fc2463a5124d00ae5a387ebbf90a4c3f08a596cafafee29776597b0fdaa58",
+  "verification": "GLB 2.0 header/chunks, buffer bounds, accessor counts, finite coordinates, unit normals, index bounds, positive exported triangle areas",
+  "totals": {
+    "models": 89,
+    "parts": 1390,
+    "vertices": 121174,
+    "triangles": 206052,
+    "bytes": 6479732
+  },
+  "models": [
+    {
+      "id": "OBJ_C01",
+      "name": "Grain de popcorn",
+      "category": "Objects",
+      "parts": 7,
+      "vertices": 1022,
+      "triangles": 2016,
+      "bounds": [
+        [
+          -0.845,
+          -0.5,
+          -0.72
+        ],
+        [
+          0.85,
+          1.09,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C01.glb",
+      "bytes": 54340
+    },
+    {
+      "id": "OBJ_C02",
+      "name": "Biscuit cabossé",
+      "category": "Objects",
+      "parts": 8,
+      "vertices": 1008,
+      "triangles": 1856,
+      "bounds": [
+        [
+          -0.9,
+          -0.25,
+          -0.9
+        ],
+        [
+          0.9,
+          0.46,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C02.glb",
+      "bytes": 52928
+    },
+    {
+      "id": "OBJ_C03",
+      "name": "Brique de jeu",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 844,
+      "triangles": 1100,
+      "bounds": [
+        [
+          -1.396,
+          -0.45,
+          -0.5
+        ],
+        [
+          1.396,
+          0.69,
+          0.5
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C03.glb",
+      "bytes": 41748
+    },
+    {
+      "id": "OBJ_C04",
+      "name": "Canard de bain",
+      "category": "Objects",
+      "parts": 8,
+      "vertices": 1040,
+      "triangles": 2024,
+      "bounds": [
+        [
+          -0.96,
+          -0.525,
+          -1.36
+        ],
+        [
+          0.96,
+          1.525,
+          1.15
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C04.glb",
+      "bytes": 55528
+    },
+    {
+      "id": "OBJ_C05",
+      "name": "Écrou géant",
+      "category": "Objects",
+      "parts": 8,
+      "vertices": 276,
+      "triangles": 200,
+      "bounds": [
+        [
+          -0.884,
+          -0.55,
+          -0.96707
+        ],
+        [
+          0.884,
+          0.75,
+          0.96707
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C05.glb",
+      "bytes": 15468
+    },
+    {
+      "id": "OBJ_C06",
+      "name": "Bobine de fil",
+      "category": "Objects",
+      "parts": 10,
+      "vertices": 740,
+      "triangles": 864,
+      "bounds": [
+        [
+          -0.99,
+          -0.85,
+          -0.75
+        ],
+        [
+          0.92885,
+          0.99,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C06.glb",
+      "bytes": 36172
+    },
+    {
+      "id": "OBJ_C07",
+      "name": "Chaussette roulée",
+      "category": "Objects",
+      "parts": 16,
+      "vertices": 1970,
+      "triangles": 3780,
+      "bounds": [
+        [
+          -0.97,
+          -0.97,
+          -0.5
+        ],
+        [
+          0.97,
+          0.97,
+          0.5
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C07.glb",
+      "bytes": 104460
+    },
+    {
+      "id": "OBJ_C08",
+      "name": "Pièce étoilée",
+      "category": "Objects",
+      "parts": 14,
+      "vertices": 444,
+      "triangles": 336,
+      "bounds": [
+        [
+          -0.848,
+          -0.848,
+          -0.42704
+        ],
+        [
+          0.848,
+          0.848,
+          0.18
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C08.glb",
+      "bytes": 25720
+    },
+    {
+      "id": "OBJ_C09",
+      "name": "Boulon spatial",
+      "category": "Objects",
+      "parts": 5,
+      "vertices": 330,
+      "triangles": 320,
+      "bounds": [
+        [
+          -0.55,
+          -0.95,
+          -0.55
+        ],
+        [
+          0.55,
+          1.05,
+          0.55
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C09.glb",
+      "bytes": 16048
+    },
+    {
+      "id": "OBJ_C10",
+      "name": "Galet lunaire",
+      "category": "Objects",
+      "parts": 7,
+      "vertices": 778,
+      "triangles": 1464,
+      "bounds": [
+        [
+          -0.85,
+          -0.6,
+          -0.9
+        ],
+        [
+          0.85,
+          0.6,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_C10.glb",
+      "bytes": 42084
+    },
+    {
+      "id": "OBJ_U01",
+      "name": "Macaron géant",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 1526,
+      "triangles": 2944,
+      "bounds": [
+        [
+          -0.99,
+          -0.725,
+          -0.99
+        ],
+        [
+          0.99,
+          0.725,
+          0.99
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U01.glb",
+      "bytes": 80480
+    },
+    {
+      "id": "OBJ_U02",
+      "name": "Cuillère tordue",
+      "category": "Objects",
+      "parts": 4,
+      "vertices": 462,
+      "triangles": 876,
+      "bounds": [
+        [
+          -0.5,
+          -0.03,
+          -1.2
+        ],
+        [
+          0.5,
+          0.44,
+          1.23
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U02.glb",
+      "bytes": 25104
+    },
+    {
+      "id": "OBJ_U03",
+      "name": "Dé rebondissant",
+      "category": "Objects",
+      "parts": 9,
+      "vertices": 1192,
+      "triangles": 2316,
+      "bounds": [
+        [
+          -1.41,
+          -0.75,
+          -0.81
+        ],
+        [
+          1.41,
+          0.81,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U03.glb",
+      "bytes": 63112
+    },
+    {
+      "id": "OBJ_U04",
+      "name": "Robot culbuto",
+      "category": "Objects",
+      "parts": 12,
+      "vertices": 1348,
+      "triangles": 2456,
+      "bounds": [
+        [
+          -1.2,
+          -0.8,
+          -0.77
+        ],
+        [
+          1.2,
+          1.93,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U04.glb",
+      "bytes": 71916
+    },
+    {
+      "id": "OBJ_U05",
+      "name": "Clé à ressort",
+      "category": "Objects",
+      "parts": 10,
+      "vertices": 656,
+      "triangles": 760,
+      "bounds": [
+        [
+          -0.55,
+          -0.25,
+          -1.5
+        ],
+        [
+          0.55,
+          0.25,
+          1.7
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U05.glb",
+      "bytes": 32672
+    },
+    {
+      "id": "OBJ_U06",
+      "name": "Aimant fer à cheval",
+      "category": "Objects",
+      "parts": 13,
+      "vertices": 1166,
+      "triangles": 2088,
+      "bounds": [
+        [
+          -1.0,
+          -1.422545,
+          -0.31
+        ],
+        [
+          1.0,
+          1.4,
+          0.31
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U06.glb",
+      "bytes": 62976
+    },
+    {
+      "id": "OBJ_U07",
+      "name": "Coussin nuage",
+      "category": "Objects",
+      "parts": 6,
+      "vertices": 876,
+      "triangles": 1728,
+      "bounds": [
+        [
+          -1.2075,
+          -0.6405,
+          -0.84
+        ],
+        [
+          1.2075,
+          0.7854,
+          0.525
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U07.glb",
+      "bytes": 46440
+    },
+    {
+      "id": "OBJ_U08",
+      "name": "Perle nacrée",
+      "category": "Objects",
+      "parts": 10,
+      "vertices": 692,
+      "triangles": 1200,
+      "bounds": [
+        [
+          -0.95,
+          -0.55,
+          -0.85
+        ],
+        [
+          0.95,
+          0.83,
+          1.45
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U08.glb",
+      "bytes": 39124
+    },
+    {
+      "id": "OBJ_U09",
+      "name": "Pile lunaire",
+      "category": "Objects",
+      "parts": 7,
+      "vertices": 336,
+      "triangles": 292,
+      "bounds": [
+        [
+          -0.63,
+          -0.9,
+          -0.68
+        ],
+        [
+          0.63,
+          1.09,
+          0.63
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U09.glb",
+      "bytes": 17488
+    },
+    {
+      "id": "OBJ_U10",
+      "name": "Étoile en mousse",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 246,
+      "triangles": 144,
+      "bounds": [
+        [
+          -0.998613,
+          -0.19635,
+          -0.849465
+        ],
+        [
+          0.998613,
+          0.19635,
+          1.050005
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_U10.glb",
+      "bytes": 16472
+    },
+    {
+      "id": "OBJ_R01",
+      "name": "Cerise de cristal",
+      "category": "Objects",
+      "parts": 9,
+      "vertices": 1154,
+      "triangles": 2144,
+      "bounds": [
+        [
+          -1.125,
+          -0.675,
+          -0.575
+        ],
+        [
+          1.125,
+          1.35,
+          0.575
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R01.glb",
+      "bytes": 60872
+    },
+    {
+      "id": "OBJ_R02",
+      "name": "Donut arc-en-ciel",
+      "category": "Objects",
+      "parts": 35,
+      "vertices": 4256,
+      "triangles": 8148,
+      "bounds": [
+        [
+          -1.27,
+          -0.42,
+          -1.24869
+        ],
+        [
+          1.27,
+          0.555,
+          1.24869
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R02.glb",
+      "bytes": 226424
+    },
+    {
+      "id": "OBJ_R03",
+      "name": "Bille galaxie",
+      "category": "Objects",
+      "parts": 10,
+      "vertices": 1460,
+      "triangles": 2880,
+      "bounds": [
+        [
+          -0.85,
+          -0.85,
+          -0.85
+        ],
+        [
+          0.85,
+          0.85,
+          0.85
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R03.glb",
+      "bytes": 77896
+    },
+    {
+      "id": "OBJ_R04",
+      "name": "Fusée de poche",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 902,
+      "triangles": 1432,
+      "bounds": [
+        [
+          -0.854419,
+          -1.6,
+          -0.63
+        ],
+        [
+          0.854419,
+          1.625,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R04.glb",
+      "bytes": 48384
+    },
+    {
+      "id": "OBJ_R05",
+      "name": "Engrenage soleil",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 390,
+      "triangles": 288,
+      "bounds": [
+        [
+          -1.025,
+          -1.025,
+          -0.37
+        ],
+        [
+          1.025,
+          1.025,
+          0.3
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R05.glb",
+      "bytes": 21132
+    },
+    {
+      "id": "OBJ_R06",
+      "name": "Ampoule bonbon",
+      "category": "Objects",
+      "parts": 10,
+      "vertices": 774,
+      "triangles": 1156,
+      "bounds": [
+        [
+          -0.75,
+          -1.4,
+          -0.75
+        ],
+        [
+          0.75,
+          1.15,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R06.glb",
+      "bytes": 41256
+    },
+    {
+      "id": "OBJ_R07",
+      "name": "Télécommande rétro",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 962,
+      "triangles": 1496,
+      "bounds": [
+        [
+          -0.704,
+          -0.175,
+          -2.01
+        ],
+        [
+          0.704,
+          0.35,
+          1.075
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R07.glb",
+      "bytes": 50580
+    },
+    {
+      "id": "OBJ_R08",
+      "name": "Diamant azur",
+      "category": "Objects",
+      "parts": 6,
+      "vertices": 242,
+      "triangles": 332,
+      "bounds": [
+        [
+          -0.8,
+          -0.65,
+          -0.8
+        ],
+        [
+          0.8,
+          1.05,
+          0.8
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R08.glb",
+      "bytes": 15412
+    },
+    {
+      "id": "OBJ_R09",
+      "name": "Comète miniature",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 972,
+      "triangles": 1772,
+      "bounds": [
+        [
+          -1.25,
+          -0.55,
+          -0.75
+        ],
+        [
+          1.93,
+          0.95,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R09.glb",
+      "bytes": 54868
+    },
+    {
+      "id": "OBJ_R10",
+      "name": "Carte stellaire",
+      "category": "Objects",
+      "parts": 11,
+      "vertices": 1084,
+      "triangles": 1772,
+      "bounds": [
+        [
+          -1.21,
+          -0.08,
+          -0.75
+        ],
+        [
+          1.21,
+          0.24,
+          0.75
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_R10.glb",
+      "bytes": 56116
+    },
+    {
+      "id": "OBJ_E01",
+      "name": "Gaufre royale",
+      "category": "Objects",
+      "parts": 23,
+      "vertices": 1448,
+      "triangles": 2260,
+      "bounds": [
+        [
+          -0.9,
+          -0.225,
+          -0.9
+        ],
+        [
+          0.9,
+          1.121,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E01.glb",
+      "bytes": 79432
+    },
+    {
+      "id": "OBJ_E02",
+      "name": "Cornet volcan",
+      "category": "Objects",
+      "parts": 9,
+      "vertices": 978,
+      "triangles": 1808,
+      "bounds": [
+        [
+          -0.675,
+          -1.3,
+          -0.725
+        ],
+        [
+          0.675,
+          1.95,
+          0.675
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E02.glb",
+      "bytes": 52384
+    },
+    {
+      "id": "OBJ_E03",
+      "name": "Dragon à roulettes",
+      "category": "Objects",
+      "parts": 18,
+      "vertices": 1412,
+      "triangles": 2328,
+      "bounds": [
+        [
+          -1.408557,
+          -0.775,
+          -1.475
+        ],
+        [
+          1.408557,
+          1.45,
+          1.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E03.glb",
+      "bytes": 75696
+    },
+    {
+      "id": "OBJ_E04",
+      "name": "Cube impossible",
+      "category": "Objects",
+      "parts": 21,
+      "vertices": 2106,
+      "triangles": 3360,
+      "bounds": [
+        [
+          -0.88,
+          -0.88,
+          -0.88
+        ],
+        [
+          0.88,
+          0.88,
+          0.88
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E04.glb",
+      "bytes": 106916
+    },
+    {
+      "id": "OBJ_E05",
+      "name": "Cœur mécanique",
+      "category": "Objects",
+      "parts": 13,
+      "vertices": 724,
+      "triangles": 916,
+      "bounds": [
+        [
+          -1.181712,
+          -0.725716,
+          -0.75
+        ],
+        [
+          1.181712,
+          1.248216,
+          0.3255
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E05.glb",
+      "bytes": 38712
+    },
+    {
+      "id": "OBJ_E06",
+      "name": "Batterie tonnerre",
+      "category": "Objects",
+      "parts": 24,
+      "vertices": 2292,
+      "triangles": 3912,
+      "bounds": [
+        [
+          -1.12,
+          -1.12,
+          -0.82
+        ],
+        [
+          1.12,
+          1.12,
+          0.63
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E06.glb",
+      "bytes": 120412
+    },
+    {
+      "id": "OBJ_E07",
+      "name": "Lampe champignon",
+      "category": "Objects",
+      "parts": 7,
+      "vertices": 862,
+      "triangles": 1568,
+      "bounds": [
+        [
+          -0.95,
+          -1.125,
+          -0.95
+        ],
+        [
+          0.95,
+          1.11,
+          0.95
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E07.glb",
+      "bytes": 45348
+    },
+    {
+      "id": "OBJ_E08",
+      "name": "Saphir à couronne",
+      "category": "Objects",
+      "parts": 16,
+      "vertices": 1012,
+      "triangles": 1608,
+      "bounds": [
+        [
+          -0.7,
+          -0.65,
+          -0.4325
+        ],
+        [
+          0.7,
+          1.4975,
+          0.406
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E08.glb",
+      "bytes": 56860
+    },
+    {
+      "id": "OBJ_E09",
+      "name": "Planète à anneau",
+      "category": "Objects",
+      "parts": 20,
+      "vertices": 2920,
+      "triangles": 5760,
+      "bounds": [
+        [
+          -1.33,
+          -0.75,
+          -1.33
+        ],
+        [
+          1.33,
+          0.79,
+          1.33
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E09.glb",
+      "bytes": 154268
+    },
+    {
+      "id": "OBJ_E10",
+      "name": "Boussole cosmique",
+      "category": "Objects",
+      "parts": 10,
+      "vertices": 568,
+      "triangles": 776,
+      "bounds": [
+        [
+          -0.9,
+          -0.2,
+          -0.9
+        ],
+        [
+          0.9,
+          0.47,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_E10.glb",
+      "bytes": 31256
+    },
+    {
+      "id": "OBJ_L01",
+      "name": "Popcorn couronné",
+      "category": "Objects",
+      "parts": 19,
+      "vertices": 1962,
+      "triangles": 3592,
+      "bounds": [
+        [
+          -0.845,
+          -0.5,
+          -0.72
+        ],
+        [
+          0.85,
+          1.627,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L01.glb",
+      "bytes": 105172
+    },
+    {
+      "id": "OBJ_L02",
+      "name": "Cuillère du banquet",
+      "category": "Objects",
+      "parts": 22,
+      "vertices": 2456,
+      "triangles": 4664,
+      "bounds": [
+        [
+          -1.26,
+          -0.03,
+          -1.20127
+        ],
+        [
+          1.26,
+          0.675,
+          1.23
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L02.glb",
+      "bytes": 132472
+    },
+    {
+      "id": "OBJ_L03",
+      "name": "Roi des canards",
+      "category": "Objects",
+      "parts": 19,
+      "vertices": 1956,
+      "triangles": 3588,
+      "bounds": [
+        [
+          -0.96,
+          -0.525,
+          -1.36
+        ],
+        [
+          0.96,
+          2.0005,
+          1.15
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L03.glb",
+      "bytes": 104944
+    },
+    {
+      "id": "OBJ_L04",
+      "name": "Robot disco",
+      "category": "Objects",
+      "parts": 34,
+      "vertices": 3340,
+      "triangles": 6032,
+      "bounds": [
+        [
+          -1.23,
+          -0.84,
+          -1.23
+        ],
+        [
+          1.23,
+          1.93,
+          1.23
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L04.glb",
+      "bytes": 178900
+    },
+    {
+      "id": "OBJ_L05",
+      "name": "Clé universelle",
+      "category": "Objects",
+      "parts": 21,
+      "vertices": 1784,
+      "triangles": 3100,
+      "bounds": [
+        [
+          -1.06,
+          -1.36,
+          -0.4125
+        ],
+        [
+          1.06,
+          1.81106,
+          0.2
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L05.glb",
+      "bytes": 96356
+    },
+    {
+      "id": "OBJ_L06",
+      "name": "Moteur doré",
+      "category": "Objects",
+      "parts": 14,
+      "vertices": 710,
+      "triangles": 756,
+      "bounds": [
+        [
+          -1.35,
+          -0.5,
+          -1.01
+        ],
+        [
+          1.35,
+          1.05,
+          1.1
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L06.glb",
+      "bytes": 37192
+    },
+    {
+      "id": "OBJ_L07",
+      "name": "Fauteuil nuage",
+      "category": "Objects",
+      "parts": 25,
+      "vertices": 3528,
+      "triangles": 6924,
+      "bounds": [
+        [
+          -1.42,
+          -0.971,
+          -1.35393
+        ],
+        [
+          1.42,
+          1.1858,
+          1.35393
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L07.glb",
+      "bytes": 186312
+    },
+    {
+      "id": "OBJ_L08",
+      "name": "Diamant soleil",
+      "category": "Objects",
+      "parts": 13,
+      "vertices": 288,
+      "triangles": 140,
+      "bounds": [
+        [
+          -1.45,
+          -1.25,
+          -0.4325
+        ],
+        [
+          1.45,
+          1.65,
+          0.406
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L08.glb",
+      "bytes": 19220
+    },
+    {
+      "id": "OBJ_L09",
+      "name": "Satellite jouet",
+      "category": "Objects",
+      "parts": 13,
+      "vertices": 560,
+      "triangles": 588,
+      "bounds": [
+        [
+          -2.25,
+          -0.8,
+          -0.596578
+        ],
+        [
+          2.25,
+          1.096578,
+          0.5
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L09.glb",
+      "bytes": 30972
+    },
+    {
+      "id": "OBJ_L10",
+      "name": "Fragment d’aurore",
+      "category": "Objects",
+      "parts": 27,
+      "vertices": 692,
+      "triangles": 572,
+      "bounds": [
+        [
+          -0.9,
+          -0.75,
+          -0.9
+        ],
+        [
+          0.9,
+          1.5,
+          0.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_L10.glb",
+      "bytes": 47480
+    },
+    {
+      "id": "OBJ_M01",
+      "name": "Étoile croustillante",
+      "category": "Objects",
+      "parts": 33,
+      "vertices": 2824,
+      "triangles": 5084,
+      "bounds": [
+        [
+          -1.26,
+          -0.121,
+          -1.26
+        ],
+        [
+          1.26,
+          0.7,
+          1.26
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M01.glb",
+      "bytes": 154428
+    },
+    {
+      "id": "OBJ_M02",
+      "name": "Gâteau gravité",
+      "category": "Objects",
+      "parts": 14,
+      "vertices": 1484,
+      "triangles": 2464,
+      "bounds": [
+        [
+          -1.375,
+          -0.975,
+          -1.20083
+        ],
+        [
+          1.375,
+          1.85,
+          1.20083
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M02.glb",
+      "bytes": 76216
+    },
+    {
+      "id": "OBJ_M03",
+      "name": "Canard astral",
+      "category": "Objects",
+      "parts": 39,
+      "vertices": 4206,
+      "triangles": 7928,
+      "bounds": [
+        [
+          -1.615,
+          -0.525,
+          -1.40734
+        ],
+        [
+          1.615,
+          1.9995,
+          1.40734
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M03.glb",
+      "bytes": 225596
+    },
+    {
+      "id": "OBJ_M04",
+      "name": "Mini-dino prismatique",
+      "category": "Objects",
+      "parts": 31,
+      "vertices": 2996,
+      "triangles": 5572,
+      "bounds": [
+        [
+          -1.38,
+          -0.59,
+          -1.4805
+        ],
+        [
+          1.38,
+          1.85,
+          1.9
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M04.glb",
+      "bytes": 163468
+    },
+    {
+      "id": "OBJ_M05",
+      "name": "Cœur du grand aspi",
+      "category": "Objects",
+      "parts": 32,
+      "vertices": 4550,
+      "triangles": 8940,
+      "bounds": [
+        [
+          -1.43,
+          -1.29615,
+          -1.39615
+        ],
+        [
+          1.43,
+          1.49615,
+          1.39615
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M05.glb",
+      "bytes": 239972
+    },
+    {
+      "id": "OBJ_M06",
+      "name": "Écrou infini",
+      "category": "Objects",
+      "parts": 27,
+      "vertices": 3130,
+      "triangles": 5896,
+      "bounds": [
+        [
+          -0.96,
+          -0.3,
+          -0.892681
+        ],
+        [
+          0.96,
+          0.51,
+          0.892681
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M06.glb",
+      "bytes": 165984
+    },
+    {
+      "id": "OBJ_M07",
+      "name": "Couronne de poussière",
+      "category": "Objects",
+      "parts": 26,
+      "vertices": 2984,
+      "triangles": 5608,
+      "bounds": [
+        [
+          -1.21,
+          -0.26,
+          -1.21
+        ],
+        [
+          1.21,
+          1.09,
+          1.21
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M07.glb",
+      "bytes": 159412
+    },
+    {
+      "id": "OBJ_M08",
+      "name": "Diamant cœur-monde",
+      "category": "Objects",
+      "parts": 14,
+      "vertices": 1410,
+      "triangles": 2636,
+      "bounds": [
+        [
+          -1.36,
+          -0.65,
+          -1.36
+        ],
+        [
+          1.36,
+          1.15,
+          1.36
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M08.glb",
+      "bytes": 77628
+    },
+    {
+      "id": "OBJ_M09",
+      "name": "Petit soleil de poche",
+      "category": "Objects",
+      "parts": 12,
+      "vertices": 472,
+      "triangles": 656,
+      "bounds": [
+        [
+          -1.3,
+          -1.28273,
+          -0.775
+        ],
+        [
+          1.3,
+          1.28273,
+          0.775
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M09.glb",
+      "bytes": 28980
+    },
+    {
+      "id": "OBJ_M10",
+      "name": "Noyau de la grande pièce",
+      "category": "Objects",
+      "parts": 44,
+      "vertices": 6424,
+      "triangles": 12672,
+      "bounds": [
+        [
+          -1.11,
+          -1.11,
+          -1.08493
+        ],
+        [
+          1.11,
+          1.11,
+          1.08493
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M10.glb",
+      "bytes": 338220
+    },
+    {
+      "id": "OBJ_M11",
+      "name": "Buste aux dents d’or",
+      "category": "Objects",
+      "parts": 19,
+      "vertices": 1638,
+      "triangles": 2816,
+      "bounds": [
+        [
+          -0.8,
+          -1.45,
+          -1.11
+        ],
+        [
+          0.8,
+          1.752653,
+          0.5
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M11.glb",
+      "bytes": 87900
+    },
+    {
+      "id": "OBJ_M12",
+      "name": "Peluche Câline",
+      "category": "Objects",
+      "parts": 22,
+      "vertices": 3212,
+      "triangles": 6336,
+      "bounds": [
+        [
+          -1.42,
+          -1.125,
+          -1.35393
+        ],
+        [
+          1.42,
+          1.79,
+          1.35393
+        ]
+      ],
+      "file": "art/glb/Objects/OBJ_M12.glb",
+      "bytes": 169812
+    },
+    {
+      "id": "ASP_01",
+      "name": "Poussi-Pouf",
+      "category": "VacuumBodies",
+      "parts": 16,
+      "vertices": 960,
+      "triangles": 1280,
+      "bounds": [
+        [
+          -0.7,
+          -0.715,
+          -0.74
+        ],
+        [
+          0.82,
+          1.26,
+          0.7525
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_01.glb",
+      "bytes": 51044
+    },
+    {
+      "id": "ASP_02",
+      "name": "Turbo Biscotte",
+      "category": "VacuumBodies",
+      "parts": 14,
+      "vertices": 584,
+      "triangles": 600,
+      "bounds": [
+        [
+          -0.78,
+          -0.69,
+          -0.74
+        ],
+        [
+          1.02,
+          1.26,
+          0.7525
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_02.glb",
+      "bytes": 32068
+    },
+    {
+      "id": "ASP_03",
+      "name": "Bazar 300",
+      "category": "VacuumBodies",
+      "parts": 16,
+      "vertices": 510,
+      "triangles": 348,
+      "bounds": [
+        [
+          -0.76,
+          -0.83,
+          -0.74
+        ],
+        [
+          0.82,
+          1.26,
+          0.7525
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_03.glb",
+      "bytes": 28888
+    },
+    {
+      "id": "ASP_04",
+      "name": "Ouragan de salon",
+      "category": "VacuumBodies",
+      "parts": 16,
+      "vertices": 884,
+      "triangles": 936,
+      "bounds": [
+        [
+          -0.75,
+          -0.715,
+          -0.75
+        ],
+        [
+          0.82,
+          1.26,
+          0.7525
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_04.glb",
+      "bytes": 44976
+    },
+    {
+      "id": "ASP_05",
+      "name": "Coffre-Turbo",
+      "category": "VacuumBodies",
+      "parts": 15,
+      "vertices": 730,
+      "triangles": 888,
+      "bounds": [
+        [
+          -0.795,
+          -0.675,
+          -0.74
+        ],
+        [
+          0.82,
+          1.26,
+          0.875
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_05.glb",
+      "bytes": 39916
+    },
+    {
+      "id": "ASP_06",
+      "name": "Comète Express",
+      "category": "VacuumBodies",
+      "parts": 15,
+      "vertices": 802,
+      "triangles": 984,
+      "bounds": [
+        [
+          -1.051781,
+          -1.41,
+          -0.74
+        ],
+        [
+          1.051781,
+          1.58,
+          0.7525
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_06.glb",
+      "bytes": 43196
+    },
+    {
+      "id": "ASP_07",
+      "name": "Grand Dévore-bazar",
+      "category": "VacuumBodies",
+      "parts": 32,
+      "vertices": 1836,
+      "triangles": 2456,
+      "bounds": [
+        [
+          -1.26,
+          -0.855,
+          -0.74
+        ],
+        [
+          1.26,
+          1.6175,
+          0.83
+        ]
+      ],
+      "file": "art/glb/VacuumBodies/ASP_07.glb",
+      "bytes": 97792
+    },
+    {
+      "id": "MOD_01",
+      "name": "Embout balai",
+      "category": "Modules",
+      "parts": 11,
+      "vertices": 348,
+      "triangles": 236,
+      "bounds": [
+        [
+          -0.74,
+          -0.34,
+          -0.59
+        ],
+        [
+          0.74,
+          0.33,
+          0.915
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_01.glb",
+      "bytes": 19736
+    },
+    {
+      "id": "MOD_02",
+      "name": "Embout serpent",
+      "category": "Modules",
+      "parts": 10,
+      "vertices": 1178,
+      "triangles": 2156,
+      "bounds": [
+        [
+          -0.585,
+          -0.11,
+          -1.2175
+        ],
+        [
+          0.42,
+          0.375,
+          0.915
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_02.glb",
+      "bytes": 62212
+    },
+    {
+      "id": "MOD_03",
+      "name": "Embout éventail",
+      "category": "Modules",
+      "parts": 9,
+      "vertices": 300,
+      "triangles": 212,
+      "bounds": [
+        [
+          -0.829784,
+          -0.145,
+          -1.065
+        ],
+        [
+          0.829784,
+          0.33,
+          0.915
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_03.glb",
+      "bytes": 17776
+    },
+    {
+      "id": "MOD_04",
+      "name": "Embout précision",
+      "category": "Modules",
+      "parts": 6,
+      "vertices": 354,
+      "triangles": 332,
+      "bounds": [
+        [
+          -0.25,
+          -0.15,
+          -1.33
+        ],
+        [
+          0.25,
+          0.49,
+          0.915
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_04.glb",
+      "bytes": 18004
+    },
+    {
+      "id": "MOD_05",
+      "name": "Embout roule-bazar",
+      "category": "Modules",
+      "parts": 12,
+      "vertices": 750,
+      "triangles": 716,
+      "bounds": [
+        [
+          -0.9,
+          -0.35,
+          -0.82
+        ],
+        [
+          0.9,
+          0.33,
+          0.915
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_05.glb",
+      "bytes": 36208
+    },
+    {
+      "id": "MOD_06",
+      "name": "Embout comète",
+      "category": "Modules",
+      "parts": 17,
+      "vertices": 462,
+      "triangles": 312,
+      "bounds": [
+        [
+          -0.887128,
+          -0.212379,
+          -0.955
+        ],
+        [
+          0.887128,
+          0.332379,
+          0.915
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_06.glb",
+      "bytes": 28660
+    },
+    {
+      "id": "MOD_07",
+      "name": "Cuve rustine",
+      "category": "Modules",
+      "parts": 7,
+      "vertices": 294,
+      "triangles": 240,
+      "bounds": [
+        [
+          -0.615,
+          -1.09,
+          -0.615
+        ],
+        [
+          0.615,
+          0.93,
+          0.65
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_07.glb",
+      "bytes": 16060
+    },
+    {
+      "id": "MOD_08",
+      "name": "Cuve cargo",
+      "category": "Modules",
+      "parts": 7,
+      "vertices": 210,
+      "triangles": 136,
+      "bounds": [
+        [
+          -0.915,
+          -1.09,
+          -0.585
+        ],
+        [
+          0.915,
+          0.725,
+          0.7
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_08.glb",
+      "bytes": 12504
+    },
+    {
+      "id": "MOD_09",
+      "name": "Cuve plume",
+      "category": "Modules",
+      "parts": 9,
+      "vertices": 1154,
+      "triangles": 2144,
+      "bounds": [
+        [
+          -0.975,
+          -1.09,
+          -0.485
+        ],
+        [
+          0.975,
+          0.9,
+          0.485
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_09.glb",
+      "bytes": 60756
+    },
+    {
+      "id": "MOD_10",
+      "name": "Cuve tornade",
+      "category": "Modules",
+      "parts": 9,
+      "vertices": 594,
+      "triangles": 576,
+      "bounds": [
+        [
+          -0.67,
+          -1.09,
+          -0.67
+        ],
+        [
+          0.67,
+          0.95,
+          0.67
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_10.glb",
+      "bytes": 28568
+    },
+    {
+      "id": "MOD_11",
+      "name": "Cuve tri-facile",
+      "category": "Modules",
+      "parts": 9,
+      "vertices": 258,
+      "triangles": 160,
+      "bounds": [
+        [
+          -0.76,
+          -1.09,
+          -0.565
+        ],
+        [
+          0.76,
+          0.915,
+          0.775
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_11.glb",
+      "bytes": 15452
+    },
+    {
+      "id": "MOD_12",
+      "name": "Cuve orbitale",
+      "category": "Modules",
+      "parts": 16,
+      "vertices": 2176,
+      "triangles": 4160,
+      "bounds": [
+        [
+          -0.93,
+          -1.09,
+          -0.93
+        ],
+        [
+          0.93,
+          0.95,
+          0.93
+        ]
+      ],
+      "file": "art/glb/Modules/MOD_12.glb",
+      "bytes": 114652
+    },
+    {
+      "id": "DEC_MADO",
+      "name": "Mado Boulon",
+      "category": "Decor",
+      "parts": 31,
+      "vertices": 2422,
+      "triangles": 3824,
+      "bounds": [
+        [
+          -1.185,
+          0.02,
+          -0.7025
+        ],
+        [
+          1.23,
+          3.455,
+          0.975
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_MADO.glb",
+      "bytes": 128524
+    },
+    {
+      "id": "DEC_GOU",
+      "name": "Le chariot à popcorn",
+      "category": "Decor",
+      "parts": 20,
+      "vertices": 1224,
+      "triangles": 1536,
+      "bounds": [
+        [
+          -1.21,
+          0.09,
+          -0.8
+        ],
+        [
+          1.21,
+          3.0975,
+          0.8
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_GOU.glb",
+      "bytes": 62996
+    },
+    {
+      "id": "DEC_JOU",
+      "name": "Le présentoir des jouets",
+      "category": "Decor",
+      "parts": 17,
+      "vertices": 1186,
+      "triangles": 1792,
+      "bounds": [
+        [
+          -1.05,
+          0.07,
+          -0.58
+        ],
+        [
+          1.05,
+          1.995,
+          0.58
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_JOU.glb",
+      "bytes": 63212
+    },
+    {
+      "id": "DEC_ATE",
+      "name": "L’établi des bricoleurs",
+      "category": "Decor",
+      "parts": 20,
+      "vertices": 1620,
+      "triangles": 2776,
+      "bounds": [
+        [
+          -1.125,
+          0.075,
+          -0.67
+        ],
+        [
+          1.125,
+          2.635,
+          0.67
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_ATE.glb",
+      "bytes": 87728
+    },
+    {
+      "id": "DEC_SAL",
+      "name": "Le salon moelleux",
+      "category": "Decor",
+      "parts": 12,
+      "vertices": 822,
+      "triangles": 1180,
+      "bounds": [
+        [
+          -1.27,
+          0.015,
+          -0.61
+        ],
+        [
+          1.27,
+          1.80746,
+          0.725
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_SAL.glb",
+      "bytes": 43752
+    },
+    {
+      "id": "DEC_TRE",
+      "name": "Le coffre des merveilles",
+      "category": "Decor",
+      "parts": 16,
+      "vertices": 814,
+      "triangles": 988,
+      "bounds": [
+        [
+          -1.05,
+          -0.04,
+          -1.19
+        ],
+        [
+          1.065,
+          1.675,
+          0.695
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_TRE.glb",
+      "bytes": 44552
+    },
+    {
+      "id": "DEC_COS",
+      "name": "Le télescope des miettes",
+      "category": "Decor",
+      "parts": 9,
+      "vertices": 594,
+      "triangles": 576,
+      "bounds": [
+        [
+          -0.903873,
+          0.046088,
+          -1.162915
+        ],
+        [
+          0.889108,
+          2.21,
+          1.10889
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_COS.glb",
+      "bytes": 29076
+    },
+    {
+      "id": "DEC_TROPHY",
+      "name": "Trophée du Grand Bazar",
+      "category": "Decor",
+      "parts": 26,
+      "vertices": 2032,
+      "triangles": 3464,
+      "bounds": [
+        [
+          -1.19,
+          0.015,
+          -0.72
+        ],
+        [
+          1.19,
+          1.7437,
+          0.72
+        ]
+      ],
+      "file": "art/glb/Decor/DEC_TROPHY.glb",
+      "bytes": 110284
+    }
+  ]
+}

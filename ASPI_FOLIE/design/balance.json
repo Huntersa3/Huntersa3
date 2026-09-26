@@ -1,0 +1,1433 @@
+{
+ "status": "Specification de conception initiale; aucune statistique comportementale observee",
+ "server_players_alpha": 8,
+ "rarity_order": [
+  "Commun",
+  "Inhabituel",
+  "Rare",
+  "Epique",
+  "Legendaire",
+  "Mythique"
+ ],
+ "world_spawn_rarity_probabilities": [
+  0.7,
+  0.2,
+  0.08,
+  0.017,
+  0.0028,
+  0.0002
+ ],
+ "world_spawn_max_per_min": 120,
+ "world_object_ttl_seconds": [
+  75,
+  100,
+  150,
+  220,
+  320,
+  480
+ ],
+ "capture": {
+  "formula": "clamp(base_seconds * (10+4*(required_level-1)) / (10+4*(player_level-1)), 0.35, 8.0)",
+  "max_concurrent_per_player": 1,
+  "level_gate_required": true,
+  "bag_volume_gate_required": true,
+  "claim_lease_seconds": 10,
+  "max_capture_seconds": 8,
+  "interrupted_release_grace_seconds": 0.75
+ },
+ "economy": {
+  "first_sale_one_time_bonus_coins": 30,
+  "upgrade_cost_formula": "5*round(10*1.20**(target_level-2))",
+  "paid_coins_buy_free_pack_keys": false,
+  "loot_sale_copy_to_album": true,
+  "robux_upgrades_status": "OPTION A VALIDER AVANT IMPLEMENTATION SELON POLITIQUE PAID RANDOM ITEMS"
+ },
+ "ranked": {
+  "round_seconds": 90,
+  "intermission_seconds": 15,
+  "loaner_power": 30,
+  "loaner_capacity": 30,
+  "loaner_range_studs": 3.0,
+  "no_premium_modifiers": true,
+  "pack_voucher_per_eligible_completion": 1,
+  "vouchers_per_pack": 3,
+  "min_active_seconds": 45,
+  "coin_reward_formula": "20 + min(40, floor(score/25)) + 10_if_podium",
+  "max_coin_reward": 70,
+  "scene": "Grand Bazar layout reused with fixed scoring rules",
+  "name": "Course Express",
+  "loaner_level": 6,
+  "loaner_stats_override_note": "Level 6 gives power 30; loaner capacity 30 and range 3.0 are fixed course overrides, independent of personal level stats.",
+  "pool_item_ids": [
+   "OBJ_C01",
+   "OBJ_C02",
+   "OBJ_C03",
+   "OBJ_C04",
+   "OBJ_U01",
+   "OBJ_U02",
+   "OBJ_U03"
+  ],
+  "random_rarity_draw_enabled": false,
+  "premium_items_allowed": false,
+  "score": {
+   "points_per_unique_collection": 10,
+   "triplet_bonus_points": 20,
+   "triplet_required_ids": [
+    "OBJ_C01",
+    "OBJ_C03",
+    "OBJ_U01"
+   ],
+   "repeatable_with_disjoint_instances": true,
+   "selling_or_depositing_adds_points": false,
+   "unique_instance_credit_max": 1
+  },
+  "spawn_plan": {
+   "version": "CE001",
+   "random_draws": false,
+   "slot_count": 14,
+   "initial_spawn": "One object per slot, item=pool[slot_index modulo 7].",
+   "clock_tick_seconds": 0.5,
+   "slot_rotation": "At each tick, visit slot=tick_index modulo 14. Refill only if empty; item=pool[(slot_index+phase_offset) modulo 7]. Occupied or claimed slots remain untouched.",
+   "phase_offset_before_45_seconds": 0,
+   "phase_offset_after_45_seconds": 3,
+   "comparability": "Same pool, slot geometry, clock plan and start rules for every course of the same plan version; captures affect actual availability."
+  },
+  "course_inventory": "Temporary only; merchant depot empties bag, no world sale or album entry; score already earned once on capture.",
+  "solo_fallback": {
+   "enabled": true,
+   "name": "Contrat Express solo",
+   "loaner": "same fixed course loaner",
+   "pool": "same seven item IDs",
+   "spawn_plan": "same versioned course plan",
+   "round_seconds": 90,
+   "intermission_seconds": 15,
+   "min_active_seconds": 45,
+   "vouchers_per_eligible_completion": 1,
+   "vouchers_per_pack": 3,
+   "global_multiplayer_leaderboard_eligible": false,
+   "solo_coin_podium_bonus": 0,
+   "premium_modifiers": false
+  }
+ },
+ "packs": {
+  "items_per_pack": 1,
+  "types": [
+   "palette",
+   "buse_visuelle",
+   "trainee",
+   "emote"
+  ],
+  "gameplay_modules_in_random_pool": false,
+  "duplicate_threads_by_tier": [
+   5,
+   10,
+   25,
+   60,
+   150,
+   400
+  ],
+  "targeted_unlock_threads_by_tier": [
+   100,
+   180,
+   350,
+   700,
+   1200,
+   2000
+  ],
+  "pity_after_consecutive_below_rare": 9,
+  "mythic_guarantee_draw": 200,
+  "thread_currency_non_purchasable": true,
+  "first_free_pack": "After first tutorial sale; premium storefront locked until granted",
+  "base_rarity_probabilities": [
+   0.64,
+   0.24,
+   0.09,
+   0.025,
+   0.0045,
+   0.0005
+  ],
+  "rare_pity_conditional_probabilities": [
+   0,
+   0,
+   0.75,
+   0.20833333333333334,
+   0.0375,
+   0.004166666666666667
+  ],
+  "mythic_pity_probabilities": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "cosmetic_pool_size_by_tier": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "cosmetics": [
+   {
+    "id": "COS_01_01",
+    "name": "Rouge Mado",
+    "rarity": "Commun",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_02",
+    "name": "Bleu chiffon",
+    "rarity": "Commun",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_03",
+    "name": "Rayure de craie",
+    "rarity": "Commun",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_04",
+    "name": "Pois de peinture",
+    "rarity": "Commun",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_05",
+    "name": "Petit nuage",
+    "rarity": "Commun",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_06",
+    "name": "Grains de papier",
+    "rarity": "Commun",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_07",
+    "name": "Salut du tuyau",
+    "rarity": "Commun",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_01_08",
+    "name": "Petit dépoussiérage",
+    "rarity": "Commun",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.08,
+    "duplicate_threads": 5,
+    "craft_threads": 100,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "common"
+   },
+   {
+    "id": "COS_02_01",
+    "name": "Menthe propre",
+    "rarity": "Inhabituel",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_02",
+    "name": "Pêche pétillante",
+    "rarity": "Inhabituel",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_03",
+    "name": "Ruban zigzag",
+    "rarity": "Inhabituel",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_04",
+    "name": "Carreaux d’atelier",
+    "rarity": "Inhabituel",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_05",
+    "name": "Feuilles tournoyantes",
+    "rarity": "Inhabituel",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_06",
+    "name": "Bulles rondes",
+    "rarity": "Inhabituel",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_07",
+    "name": "Pas du balai",
+    "rarity": "Inhabituel",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_02_08",
+    "name": "Tour du sac",
+    "rarity": "Inhabituel",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.03,
+    "duplicate_threads": 10,
+    "craft_threads": 180,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "uncommon"
+   },
+   {
+    "id": "COS_03_01",
+    "name": "Cobalt brillant",
+    "rarity": "Rare",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_02",
+    "name": "Violet bonbon",
+    "rarity": "Rare",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_03",
+    "name": "Damier rétro",
+    "rarity": "Rare",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_04",
+    "name": "Rayures racing",
+    "rarity": "Rare",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_05",
+    "name": "Comètes de papier",
+    "rarity": "Rare",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_06",
+    "name": "Étincelles bleues",
+    "rarity": "Rare",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_07",
+    "name": "Tour de buse",
+    "rarity": "Rare",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_03_08",
+    "name": "Danse du chiffon",
+    "rarity": "Rare",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.01125,
+    "duplicate_threads": 25,
+    "craft_threads": 350,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "rare"
+   },
+   {
+    "id": "COS_04_01",
+    "name": "Nuit électrique",
+    "rarity": "Epique",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_02",
+    "name": "Aurore pastel",
+    "rarity": "Epique",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_03",
+    "name": "Circuit lumineux",
+    "rarity": "Epique",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_04",
+    "name": "Graffiti animé",
+    "rarity": "Epique",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_05",
+    "name": "Anneaux néon",
+    "rarity": "Epique",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_06",
+    "name": "Pluie de confettis",
+    "rarity": "Epique",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_07",
+    "name": "Moonwalk de poussière",
+    "rarity": "Epique",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_04_08",
+    "name": "Jonglage au chiffon",
+    "rarity": "Epique",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.003125,
+    "duplicate_threads": 60,
+    "craft_threads": 700,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "epic"
+   },
+   {
+    "id": "COS_05_01",
+    "name": "Or solaire",
+    "rarity": "Legendaire",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_02",
+    "name": "Cuivre royal",
+    "rarity": "Legendaire",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_03",
+    "name": "Filigrane soleil",
+    "rarity": "Legendaire",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_04",
+    "name": "Mosaïque dorée",
+    "rarity": "Legendaire",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_05",
+    "name": "Étoiles dorées",
+    "rarity": "Legendaire",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_06",
+    "name": "Rubans arc-en-ciel",
+    "rarity": "Legendaire",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_07",
+    "name": "Couronnement Mado",
+    "rarity": "Legendaire",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_05_08",
+    "name": "Fanfare du tuyau",
+    "rarity": "Legendaire",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 0.0005625,
+    "duplicate_threads": 150,
+    "craft_threads": 1200,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "legendary"
+   },
+   {
+    "id": "COS_06_01",
+    "name": "Galaxie vivante",
+    "rarity": "Mythique",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_02",
+    "name": "Prisme infini",
+    "rarity": "Mythique",
+    "category": "palette",
+    "implementation": "material/color or texture variation on existing chassis mesh",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_03",
+    "name": "Constellation mobile",
+    "rarity": "Mythique",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_04",
+    "name": "Cristal irisé",
+    "rarity": "Mythique",
+    "category": "buse_visuelle",
+    "implementation": "material/texture variation on existing nozzle mesh",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_05",
+    "name": "Mini nébuleuse",
+    "rarity": "Mythique",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_06",
+    "name": "Portail de bulles",
+    "rarity": "Mythique",
+    "category": "trainee",
+    "implementation": "pooled particles, no additional mesh",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_07",
+    "name": "Danse supernova",
+    "rarity": "Mythique",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   },
+   {
+    "id": "COS_06_08",
+    "name": "Gravité zéro",
+    "rarity": "Mythique",
+    "category": "emote",
+    "implementation": "avatar/attachment animation, existing meshes only",
+    "base_draw_probability": 6.25e-05,
+    "duplicate_threads": 400,
+    "craft_threads": 2000,
+    "stat_modifiers": {},
+    "tradable": false,
+    "sellable_for_coins": false,
+    "rarity_id": "mythic"
+   }
+  ],
+  "deterministic_guarantee_state_machine": "If mythic_misses >=199 then draw Mythic; else if below_rare_streak >=9 then conditional Rare+ draw; else base draw. Within rarity draw uniformly among 8 items. Then mythic_misses=0 on Mythic else +1; below_rare_streak=0 on Rare+ else +1. A duplicate remains a valid rarity result."
+ },
+ "levels": [
+  {
+   "level": 1,
+   "upgrade_coin_cost": 0,
+   "cumulative_coin_cost": 0,
+   "power": 10,
+   "capacity_units": 18,
+   "range_studs": 2.6,
+   "chassis_stage": 1
+  },
+  {
+   "level": 2,
+   "upgrade_coin_cost": 50,
+   "cumulative_coin_cost": 50,
+   "power": 14,
+   "capacity_units": 21,
+   "range_studs": 2.63,
+   "chassis_stage": 1
+  },
+  {
+   "level": 3,
+   "upgrade_coin_cost": 60,
+   "cumulative_coin_cost": 110,
+   "power": 18,
+   "capacity_units": 24,
+   "range_studs": 2.66,
+   "chassis_stage": 1
+  },
+  {
+   "level": 4,
+   "upgrade_coin_cost": 70,
+   "cumulative_coin_cost": 180,
+   "power": 22,
+   "capacity_units": 27,
+   "range_studs": 2.69,
+   "chassis_stage": 1
+  },
+  {
+   "level": 5,
+   "upgrade_coin_cost": 85,
+   "cumulative_coin_cost": 265,
+   "power": 26,
+   "capacity_units": 30,
+   "range_studs": 2.72,
+   "chassis_stage": 2
+  },
+  {
+   "level": 6,
+   "upgrade_coin_cost": 105,
+   "cumulative_coin_cost": 370,
+   "power": 30,
+   "capacity_units": 38,
+   "range_studs": 2.75,
+   "chassis_stage": 2
+  },
+  {
+   "level": 7,
+   "upgrade_coin_cost": 125,
+   "cumulative_coin_cost": 495,
+   "power": 34,
+   "capacity_units": 41,
+   "range_studs": 2.78,
+   "chassis_stage": 2
+  },
+  {
+   "level": 8,
+   "upgrade_coin_cost": 150,
+   "cumulative_coin_cost": 645,
+   "power": 38,
+   "capacity_units": 44,
+   "range_studs": 2.81,
+   "chassis_stage": 2
+  },
+  {
+   "level": 9,
+   "upgrade_coin_cost": 180,
+   "cumulative_coin_cost": 825,
+   "power": 42,
+   "capacity_units": 47,
+   "range_studs": 2.84,
+   "chassis_stage": 2
+  },
+  {
+   "level": 10,
+   "upgrade_coin_cost": 215,
+   "cumulative_coin_cost": 1040,
+   "power": 46,
+   "capacity_units": 50,
+   "range_studs": 2.87,
+   "chassis_stage": 3
+  },
+  {
+   "level": 11,
+   "upgrade_coin_cost": 260,
+   "cumulative_coin_cost": 1300,
+   "power": 50,
+   "capacity_units": 58,
+   "range_studs": 2.9,
+   "chassis_stage": 3
+  },
+  {
+   "level": 12,
+   "upgrade_coin_cost": 310,
+   "cumulative_coin_cost": 1610,
+   "power": 54,
+   "capacity_units": 61,
+   "range_studs": 2.93,
+   "chassis_stage": 3
+  },
+  {
+   "level": 13,
+   "upgrade_coin_cost": 370,
+   "cumulative_coin_cost": 1980,
+   "power": 58,
+   "capacity_units": 64,
+   "range_studs": 2.96,
+   "chassis_stage": 3
+  },
+  {
+   "level": 14,
+   "upgrade_coin_cost": 445,
+   "cumulative_coin_cost": 2425,
+   "power": 62,
+   "capacity_units": 67,
+   "range_studs": 2.99,
+   "chassis_stage": 3
+  },
+  {
+   "level": 15,
+   "upgrade_coin_cost": 535,
+   "cumulative_coin_cost": 2960,
+   "power": 66,
+   "capacity_units": 70,
+   "range_studs": 3.02,
+   "chassis_stage": 4
+  },
+  {
+   "level": 16,
+   "upgrade_coin_cost": 640,
+   "cumulative_coin_cost": 3600,
+   "power": 70,
+   "capacity_units": 78,
+   "range_studs": 3.05,
+   "chassis_stage": 4
+  },
+  {
+   "level": 17,
+   "upgrade_coin_cost": 770,
+   "cumulative_coin_cost": 4370,
+   "power": 74,
+   "capacity_units": 81,
+   "range_studs": 3.08,
+   "chassis_stage": 4
+  },
+  {
+   "level": 18,
+   "upgrade_coin_cost": 925,
+   "cumulative_coin_cost": 5295,
+   "power": 78,
+   "capacity_units": 84,
+   "range_studs": 3.11,
+   "chassis_stage": 4
+  },
+  {
+   "level": 19,
+   "upgrade_coin_cost": 1110,
+   "cumulative_coin_cost": 6405,
+   "power": 82,
+   "capacity_units": 87,
+   "range_studs": 3.14,
+   "chassis_stage": 4
+  },
+  {
+   "level": 20,
+   "upgrade_coin_cost": 1330,
+   "cumulative_coin_cost": 7735,
+   "power": 86,
+   "capacity_units": 90,
+   "range_studs": 3.17,
+   "chassis_stage": 5
+  },
+  {
+   "level": 21,
+   "upgrade_coin_cost": 1595,
+   "cumulative_coin_cost": 9330,
+   "power": 90,
+   "capacity_units": 98,
+   "range_studs": 3.2,
+   "chassis_stage": 5
+  },
+  {
+   "level": 22,
+   "upgrade_coin_cost": 1915,
+   "cumulative_coin_cost": 11245,
+   "power": 94,
+   "capacity_units": 101,
+   "range_studs": 3.23,
+   "chassis_stage": 5
+  },
+  {
+   "level": 23,
+   "upgrade_coin_cost": 2300,
+   "cumulative_coin_cost": 13545,
+   "power": 98,
+   "capacity_units": 104,
+   "range_studs": 3.26,
+   "chassis_stage": 5
+  },
+  {
+   "level": 24,
+   "upgrade_coin_cost": 2760,
+   "cumulative_coin_cost": 16305,
+   "power": 102,
+   "capacity_units": 107,
+   "range_studs": 3.29,
+   "chassis_stage": 5
+  },
+  {
+   "level": 25,
+   "upgrade_coin_cost": 3310,
+   "cumulative_coin_cost": 19615,
+   "power": 106,
+   "capacity_units": 110,
+   "range_studs": 3.32,
+   "chassis_stage": 6
+  },
+  {
+   "level": 26,
+   "upgrade_coin_cost": 3975,
+   "cumulative_coin_cost": 23590,
+   "power": 110,
+   "capacity_units": 118,
+   "range_studs": 3.35,
+   "chassis_stage": 6
+  },
+  {
+   "level": 27,
+   "upgrade_coin_cost": 4770,
+   "cumulative_coin_cost": 28360,
+   "power": 114,
+   "capacity_units": 121,
+   "range_studs": 3.38,
+   "chassis_stage": 6
+  },
+  {
+   "level": 28,
+   "upgrade_coin_cost": 5725,
+   "cumulative_coin_cost": 34085,
+   "power": 118,
+   "capacity_units": 124,
+   "range_studs": 3.4,
+   "chassis_stage": 6
+  },
+  {
+   "level": 29,
+   "upgrade_coin_cost": 6870,
+   "cumulative_coin_cost": 40955,
+   "power": 122,
+   "capacity_units": 127,
+   "range_studs": 3.4,
+   "chassis_stage": 6
+  },
+  {
+   "level": 30,
+   "upgrade_coin_cost": 8240,
+   "cumulative_coin_cost": 49195,
+   "power": 126,
+   "capacity_units": 130,
+   "range_studs": 3.4,
+   "chassis_stage": 7
+  }
+ ],
+ "sector_recommended_levels": [
+  1,
+  5,
+  10,
+  15,
+  20,
+  25
+ ],
+ "sectors_hard_locked": false,
+ "modules": {
+  "active_special_slots": 1,
+  "slot_rule": "nozzle OR tank; other part stays standard",
+  "acquisition": "deterministic coin purchase at level gate",
+  "in_random_packs": false,
+  "catalogue": [
+   {
+    "id": "MOD_01",
+    "name": "Embout balai",
+    "type": "nozzle",
+    "required_level": 1,
+    "price_coins": 0,
+    "effect": "Équipement de départ : zone d’aspiration standard, sans bonus. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_02",
+    "name": "Embout serpent",
+    "type": "nozzle",
+    "required_level": 5,
+    "price_coins": 95,
+    "effect": "Portée +15 %, largeur −15 %. Ligne de vue obligatoire ; ne traverse jamais murs ou meubles. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_03",
+    "name": "Embout éventail",
+    "type": "nozzle",
+    "required_level": 10,
+    "price_coins": 365,
+    "effect": "Largeur +20 %, vitesse d’aspiration −10 %. Une seule prise active. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_04",
+    "name": "Embout précision",
+    "type": "nozzle",
+    "required_level": 15,
+    "price_coins": 1035,
+    "effect": "Priorité manuelle facilitée et cône réduit de 25 %. Aucun seuil de niveau contourné. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_05",
+    "name": "Embout roule-bazar",
+    "type": "nozzle",
+    "required_level": 20,
+    "price_coins": 2705,
+    "effect": "Réduit de 15 % le frein de déplacement pendant la capture ; portée −10 %. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_06",
+    "name": "Embout comète",
+    "type": "nozzle",
+    "required_level": 25,
+    "price_coins": 6865,
+    "effect": "Souffle latéral plus large de 20 %, temps de récupération +15 %. Aucun vol de butin sécurisé. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_07",
+    "name": "Cuve rustine",
+    "type": "tank",
+    "required_level": 1,
+    "price_coins": 0,
+    "effect": "Cuve de départ ; capacité fixée par le niveau. La jauge réelle est une interface séparée. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_08",
+    "name": "Cuve cargo",
+    "type": "tank",
+    "required_level": 5,
+    "price_coins": 95,
+    "effect": "Capacité +20 %, vitesse de déplacement −5 %. Arrondir la capacité finale à l’entier supérieur. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_09",
+    "name": "Cuve plume",
+    "type": "tank",
+    "required_level": 10,
+    "price_coins": 365,
+    "effect": "Vitesse +5 %, capacité −15 %. Ne réduit pas le temps de capture. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_10",
+    "name": "Cuve tornade",
+    "type": "tank",
+    "required_level": 15,
+    "price_coins": 1035,
+    "effect": "Regroupe visuellement les petits déchets communs dans le rayon normal. Pas de collecte bonus ni d’attraction d’objets rares. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_11",
+    "name": "Cuve tri-facile",
+    "type": "tank",
+    "required_level": 20,
+    "price_coins": 2705,
+    "effect": "Confort : permet de protéger jusqu’à trois types de collection contre la vente en un clic. Aucun multiplicateur de valeur. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   },
+   {
+    "id": "MOD_12",
+    "name": "Cuve orbitale",
+    "type": "tank",
+    "required_level": 25,
+    "price_coins": 6865,
+    "effect": "Gain de 10 % de capacité, recul du souffle réduit de 10 %, vitesse −3 %. Compromis polyvalent. Valeur initiale de réglage à tester ; modules fabriqués de façon déterministe, hors tirage des objets de la pièce. Un seul module spécial actif au total : embout OU cuve ; l’autre slot conserve son équipement standard. Les variantes purement cosmétiques sont libres."
+   }
+  ],
+  "price_formula": "0 for MOD_01/MOD_07; otherwise max(25, 5*round(0.35*cumulative_coin_cost(required_level)/5))"
+ },
+ "movement": {
+  "base_speed_studs_per_second": 16,
+  "capture_movement_slowdown_fraction": 0.2,
+  "base_target_cone_degrees": 90,
+  "blow_base_cooldown_seconds": 8
+ },
+ "module_costs": [
+  {
+   "id": "MOD_01",
+   "required_level": 1,
+   "cost_coins": 0
+  },
+  {
+   "id": "MOD_02",
+   "required_level": 5,
+   "cost_coins": 95
+  },
+  {
+   "id": "MOD_03",
+   "required_level": 10,
+   "cost_coins": 365
+  },
+  {
+   "id": "MOD_04",
+   "required_level": 15,
+   "cost_coins": 1035
+  },
+  {
+   "id": "MOD_05",
+   "required_level": 20,
+   "cost_coins": 2705
+  },
+  {
+   "id": "MOD_06",
+   "required_level": 25,
+   "cost_coins": 6865
+  },
+  {
+   "id": "MOD_07",
+   "required_level": 1,
+   "cost_coins": 0
+  },
+  {
+   "id": "MOD_08",
+   "required_level": 5,
+   "cost_coins": 95
+  },
+  {
+   "id": "MOD_09",
+   "required_level": 10,
+   "cost_coins": 365
+  },
+  {
+   "id": "MOD_10",
+   "required_level": 15,
+   "cost_coins": 1035
+  },
+  {
+   "id": "MOD_11",
+   "required_level": 20,
+   "cost_coins": 2705
+  },
+  {
+   "id": "MOD_12",
+   "required_level": 25,
+   "cost_coins": 6865
+  }
+ ],
+ "rarity_ids": [
+  "common",
+  "uncommon",
+  "rare",
+  "epic",
+  "legendary",
+  "mythic"
+ ],
+ "rarity_label_map": {
+  "common": "Commun",
+  "uncommon": "Inhabituel",
+  "rare": "Rare",
+  "epic": "Épique",
+  "legendary": "Légendaire",
+  "mythic": "Mythique"
+ },
+ "tutorial": {
+  "grants_once": true,
+  "personal_items": [
+   "OBJ_C01",
+   "OBJ_C02",
+   "OBJ_C02"
+  ],
+  "expires": "after captured, first sale, or voluntary exit from micro-zone",
+  "excluded_from_score": true,
+  "excluded_from_random_pool": true,
+  "first_sale_bonus": 30
+ },
+ "collection_storage": {
+  "album_per_model": true,
+  "locked_sale_instances_never_sold": true,
+  "free_reserve_slots": 60,
+  "premium_collection_copies_sellable": false,
+  "paid_mailbox_ttl": null,
+  "reserve_full_behavior": "no deletion; keep in bag or delivery mailbox as applicable",
+  "reduced_capacity_behavior": "keep inventory; refuse further captures until within limit"
+ },
+ "controls": {
+  "walk_speed_studs_s": 16,
+  "capture_walk_slowdown": 0.2,
+  "suction_cone_degrees": 80,
+  "blow_range_studs": 5,
+  "blow_cone_degrees": 70,
+  "blow_cooldown_s": 8,
+  "blow_displacement_immunity_s": 2,
+  "auto_target": "nearest eligible in cone with line of sight; sticky while valid",
+  "physics_prototype_only": "server logical positions; client cosmetic animation"
+ },
+ "vault_spawn_rarity_probabilities": [
+  0.0,
+  0.05,
+  0.35,
+  0.35,
+  0.2,
+  0.05
+ ],
+ "bags": [
+  {
+   "tier": 1,
+   "name": "Sac à goûter",
+   "capacity": 18,
+   "cost": 0
+  },
+  {
+   "tier": 2,
+   "name": "Sac à dos écolier",
+   "capacity": 26,
+   "cost": 40
+  },
+  {
+   "tier": 3,
+   "name": "Sac sport",
+   "capacity": 36,
+   "cost": 120
+  },
+  {
+   "tier": 4,
+   "name": "Sac aventurier",
+   "capacity": 48,
+   "cost": 300
+  },
+  {
+   "tier": 5,
+   "name": "Cartable turbo",
+   "capacity": 62,
+   "cost": 650
+  },
+  {
+   "tier": 6,
+   "name": "Sac banane XXL",
+   "capacity": 80,
+   "cost": 1200
+  },
+  {
+   "tier": 7,
+   "name": "Coffre à roulettes",
+   "capacity": 100,
+   "cost": 2200
+  },
+  {
+   "tier": 8,
+   "name": "Sac galactique",
+   "capacity": 125,
+   "cost": 3800
+  },
+  {
+   "tier": 9,
+   "name": "Sac trésor",
+   "capacity": 155,
+   "cost": 6200
+  },
+  {
+   "tier": 10,
+   "name": "Sac du champion",
+   "capacity": 190,
+   "cost": 9500
+  },
+  {
+   "tier": 11,
+   "name": "Sac infini",
+   "capacity": 230,
+   "cost": 14000
+  },
+  {
+   "tier": 12,
+   "name": "Sac de légende",
+   "capacity": 280,
+   "cost": 20000
+  }
+ ]
+}

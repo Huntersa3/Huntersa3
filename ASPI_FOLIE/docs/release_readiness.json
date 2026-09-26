@@ -1,0 +1,79 @@
+{
+  "version": "3.0.0",
+  "date": "2026-09-26",
+  "status": "Built and checked offline; owner configuration and real Roblox acceptance pending",
+  "checks": [
+    {
+      "suite": "syntax",
+      "scripts": 16,
+      "passed": true
+    },
+    {
+      "suite": "economy",
+      "scenarios": 33,
+      "passed": true
+    },
+    {
+      "suite": "persistence",
+      "scenarios": 31,
+      "passed": true
+    },
+    {
+      "suite": "commerce",
+      "scenarios": 34,
+      "passed": true
+    },
+    {
+      "suite": "contracts",
+      "assertions": 271,
+      "passed": true
+    },
+    {
+      "suite": "rankings",
+      "assertions": 49,
+      "passed": true
+    },
+    {
+      "suite": "actual Main with engine adapters",
+      "assertions": 167,
+      "passed": true
+    },
+    {
+      "suite": "rivalry",
+      "scope": "duels, steal, trophies, boards via runtime smoke",
+      "assertions": 52,
+      "passed": true
+    },
+    {
+      "suite": "luau-analyze",
+      "scope": "client, world, server, duels",
+      "unknown_globals": 0,
+      "passed": true
+    },
+    {
+      "suite": "v3 gameplay",
+      "scope": "bags, packs reveal, vault, quests, market, quick chat, multi-capture via core + runtime smoke",
+      "passed": true
+    }
+  ],
+  "geometry": {
+    "models": 87,
+    "native_parts": 1268,
+    "individual_glb_files": 87,
+    "total_exported_triangles": 151784,
+    "room_visible_parts": 357
+  },
+  "audio": {
+    "original_wav": 7,
+    "validated_pcm": true
+  },
+  "manual_remaining": [
+    "Roblox Studio execution",
+    "mobile and8player performance",
+    "published persistence and globalrankings",
+    "real Developer Product payments",
+    "account eligibility and publication"
+  ],
+  "monetization_default": "disabled until owner enters IDs and validates payments",
+  "paid_services_used": false
+}

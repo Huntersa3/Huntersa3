@@ -1,0 +1,20 @@
+{
+  "src/shared/Catalog.lua": "47f021d7f2cdb7f3893882cde774a6661d3180410b8ad4d205b455aa7ce7c53c",
+  "src/shared/Config.lua": "dc7d1332af369bfe845a21f6ce9cf69039d8dcca754cbb3b48c39b58373c8c24",
+  "src/shared/Core.lua": "5e76f17a173b9cbe46968fc4d0f7c1e94e00b1a6a9c7c25d7314bc0e32bbe34e",
+  "src/shared/ProductConfig.lua": "5caed5b1cc1b089ee85053d571c8c31878fa7a8e381730960f5dda349fb5b367",
+  "src/server/AssetFactory.lua": "21befb3bdcc65395842480af8aaca8b39a20af0f43bd5b46953ff1514c425837",
+  "src/server/AssetManifest.lua": "0b9a97c55fd95cf84a66f1f822e1138486eb72420391b11db68f8f1b450df5dc",
+  "src/server/Commerce.lua": "ebb4e908c3fff4540e9ad818001afa36ca63afdefed7d55402a911c540f01968",
+  "src/server/Contracts.lua": "f911eecc7a09e190b4a70ffd2119febfe364ca9f1ee963886c7d2b22c87fda19",
+  "src/server/Duels.lua": "a5ba2ffb5cc2396dd599264e890e23913b202faebef9f751f70aa939ecd866b3",
+  "src/server/Main.server.lua": "d9bb403857568b265113aab53fcd7e701035398f7de0abdfd75730acf7bcdb99",
+  "src/server/Market.lua": "b0cd4129b6069f42d8342028eba0dbd3939577db9e3b290197006200d2db99e7",
+  "src/server/ProfileStore.lua": "2e73746c2fb544c5e2863f0a7b8f5f98d172dc3aee5147113b18d35cc2dd041a",
+  "src/server/Rankings.lua": "d881fba071a2554f2f15b7e21075e4be52948f3693756df0c48f81aa1be2802a",
+  "src/server/ReleaseChecks.lua": "07912fbafa609246d5fe92ba38c6ae102ae7fd1910f46a135a46d297157ad353",
+  "src/server/World.lua": "d49fd572fecc3ef32540d05962d4f86759af73c49e3c24891929d14034442eae",
+  "src/client/Auras.lua": "3d32f4a521109e496087a94232667e3cdbe134ae1796953e3f1f92fc8e55c009",
+  "src/client/Main.client.lua": "e371c82004f0dfb0201dfcc21033f9b08d18512763dd4c86ec54cad543623c33",
+  "assets3d/models.json": "635fc2463a5124d00ae5a387ebbf90a4c3f08a596cafafee29776597b0fdaa58"
+}

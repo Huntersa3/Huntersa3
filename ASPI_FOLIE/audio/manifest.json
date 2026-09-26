@@ -1,0 +1,69 @@
+{
+  "authoring": "ASPI FOLIE original synthesis",
+  "assets": [
+    {
+      "file": "Capture.wav",
+      "duration": 0.25,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": false,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Sell.wav",
+      "duration": 0.7,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": false,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Upgrade.wav",
+      "duration": 1.1,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": false,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Pack.wav",
+      "duration": 1.25,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": false,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Obtain.wav",
+      "duration": 1.4,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": false,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Blow.wav",
+      "duration": 0.5,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": false,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Suction.wav",
+      "duration": 2.0,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": true,
+      "source": "Original mathematical synthesis; no external samples"
+    },
+    {
+      "file": "Ambient.wav",
+      "duration": 16.0,
+      "sampleRate": 44100,
+      "channels": 1,
+      "loop": true,
+      "source": "Original mathematical synthesis; no external samples"
+    }
+  ]
+}

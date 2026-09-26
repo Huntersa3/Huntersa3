@@ -1,0 +1,17 @@
+{
+  "name": "ASPI_FOLIE",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {"AspiShared": {"$path": "src/shared"}},
+    "ServerScriptService": {"AspiServer": {"$path": "src/server"}},
+    "StarterPlayer": {"StarterPlayerScripts": {"$path": "src/client"}},
+    "ServerStorage": {
+      "AspiCustomAssets": {
+        "$className": "Folder",
+        "Objects": {"$className": "Folder"},
+        "VacuumBodies": {"$className": "Folder"},
+        "Modules": {"$className": "Folder"}
+      }
+    }
+  }
+}
